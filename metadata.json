@@ -1,0 +1,5 @@
+{
+  "name": "Idle Farmyard",
+  "description": "An incremental web game about raising farm animals. Buy animals, collect resources, sell them for profit, and upgrade your farm to build a thriving agricultural empire.",
+  "requestFramePermissions": []
+}
